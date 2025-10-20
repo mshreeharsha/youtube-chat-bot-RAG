@@ -1,0 +1,10 @@
+flask
+langchain
+langchain_text_splitters
+youtube-transcript-api 
+langchain-community 
+langchain-core
+langchain-huggingface 
+tiktoken 
+faiss-cpu 
+python-dotenv

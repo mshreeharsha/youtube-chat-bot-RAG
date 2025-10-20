@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Youtube Video Explainer Bot",
+  "version": "1.0",
+  "description": "Chat with your AI assistant directly from Youtube!",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [
+    "http://localhost:5000/*"
+  ]
+}
